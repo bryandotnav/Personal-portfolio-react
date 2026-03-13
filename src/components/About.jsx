@@ -1,6 +1,6 @@
 import { useScrollReveal } from '../hooks/useScrollReveal'
 
-const SKILLS = ['HTML', 'CSS', 'JavaScript', 'Git', 'Node.js', 'OOP', 'CLI', 'UML']
+const SKILLS = ['HTML', 'CSS', 'JavaScript', 'Git', 'Node.js', 'OOP', 'CLI', 'UML', 'Express', 'TailwindCSS']
 
 export default function About() {
   useScrollReveal()
