@@ -1,5 +1,3 @@
-// src/components/Nav.jsx
-
 function BulbIcon({ on }) {
   return (
     <svg

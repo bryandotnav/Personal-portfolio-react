@@ -1,4 +1,3 @@
-// src/components/Projects.jsx
 import { useScrollReveal } from '../hooks/useScrollReveal'
 
 const PROJECTS = [

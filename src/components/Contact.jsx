@@ -1,4 +1,4 @@
-// src/components/Contact.jsx
+
 import { useScrollReveal } from '../hooks/useScrollReveal'
 
 const DETAILS = [

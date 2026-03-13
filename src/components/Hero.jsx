@@ -1,7 +1,3 @@
-// src/components/Hero.jsx
-// The .loaded class is added to <body> by App.jsx after mount,
-// which triggers the CSS word-slide and fade-up animations.
-
 export default function Hero() {
   return (
     <section id="hero" className="hero">
@@ -9,7 +5,6 @@ export default function Hero() {
       <p className="hero-label hero-fade">fullstack engineer · new york, ny</p>
 
       <h1>
-        {/* Each word slides up from below independently */}
         <span className="hero-word">
           <span>bryan</span>
         </span>

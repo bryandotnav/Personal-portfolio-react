@@ -1,4 +1,3 @@
-// src/components/About.jsx
 import { useScrollReveal } from '../hooks/useScrollReveal'
 
 const SKILLS = ['HTML', 'CSS', 'JavaScript', 'Git', 'Node.js', 'OOP', 'CLI', 'UML']

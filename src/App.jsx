@@ -10,12 +10,10 @@ import Footer from './components/Footer'
 export default function App() {
   const [theme, setTheme] = useState('light')
 
-  // Apply theme attribute to <html> so CSS vars respond
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme)
   }, [theme])
 
-  // Fire page-load animation: add .loaded to <body> after curtain delay
   useEffect(() => {
     const timer = setTimeout(() => {
       document.body.classList.add('loaded')
@@ -38,7 +36,6 @@ export default function App() {
 
       <main>
         <Hero />
-        <Marquee />
         <Projects />
         <About />
       </main>
