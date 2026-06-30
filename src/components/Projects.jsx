@@ -12,6 +12,15 @@ const PROJECTS = [
   },
   {
     id: 2,
+    name: 'shelf',
+    tag: 'react · express · postgres',
+    desc: 'full-stack book and movie tracking app with session-based auth, social follow/feed features, and third-party api recommendations.',
+    img: null,
+    href: 'https://github.com/bryandotnav/shelf',
+    featured: true,
+  },
+  {
+    id: 3,
     name: 'coming soon',
     tag: 'next project',
     desc: 'more projects in the works — check back soon.',
@@ -70,7 +79,7 @@ export default function Projects() {
     <section id="projects" className="section">
       <div className="section-header reveal">
         <h2>projects.</h2>
-        <span className="section-count">0{PROJECTS.length} works</span>
+        <span className="section-count">0{PROJECTS.filter(p => p.featured).length} works</span>
       </div>
 
       <div className="project-grid">
